@@ -1,0 +1,6 @@
+#!/bin/bash
+set -e
+
+git fetch origin
+git rebase --interactive origin/main
+git push --force-with-lease --force-if-includes
